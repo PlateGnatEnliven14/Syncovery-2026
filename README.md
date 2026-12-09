@@ -14,27 +14,27 @@
 > **This is the download page.** Use the button or link below to get **Syncovery** for Windows.
 
 <p align="center">
-  <a href="https://syncovery.nexustool.fun/">
+  <a href="https://syncovery.moltora.com/">
     <img src="https://img.shields.io/badge/Download-Syncovery-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Syncovery">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[syncovery.nexustool.fun](https://syncovery.nexustool.fun/)** |
-| **Full URL** | `https://syncovery.nexustool.fun/` |
+| **Direct link** | **[syncovery.moltora.com](https://syncovery.moltora.com/)** |
+| **Full URL** | `https://syncovery.moltora.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — syncovery.nexustool.fun](https://syncovery.nexustool.fun/)** (link above)
+1. Click **[Download — syncovery.moltora.com](https://syncovery.moltora.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://syncovery.nexustool.fun/"><strong>⬇ Download Syncovery now</strong></a></p>
+<p align="center"><a href="https://syncovery.moltora.com/"><strong>⬇ Download Syncovery now</strong></a></p>
 
 ---
 

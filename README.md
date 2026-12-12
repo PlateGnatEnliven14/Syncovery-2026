@@ -11,32 +11,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Syncovery** for Windows.
-
-<p align="center">
-  <a href="https://syncovery.moltora.com/">
-    <img src="https://img.shields.io/badge/Download-Syncovery-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Syncovery">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Syncovery** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[syncovery.moltora.com](https://syncovery.moltora.com/)** |
-| **Full URL** | `https://syncovery.moltora.com/` |
+| **Direct link** | **[Download](https://lddhwmtghee.stelvano.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — syncovery.moltora.com](https://syncovery.moltora.com/)** (link above)
+1. Open **[Link](https://lddhwmtghee.stelvano.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://syncovery.moltora.com/"><strong>⬇ Download Syncovery now</strong></a></p>
-
----
 
 ## About
 
